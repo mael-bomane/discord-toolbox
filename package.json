@@ -1,0 +1,21 @@
+{
+  "name": "discord-toolbox-ts",
+  "version": "1.1.0",
+  "private": true,
+  "description": "TypeScript port of discord-toolbox tampermonkey userscript",
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "build": "node build.mjs",
+    "watch": "node build.mjs --watch",
+    "all": "npm run check && npm run build"
+  },
+  "devDependencies": {
+    "@types/tampermonkey": "^5.0.4",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.5.0"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": ["esbuild"]
+  }
+}

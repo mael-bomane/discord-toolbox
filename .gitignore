@@ -1,0 +1,6 @@
+node_modules/
+*.log
+.DS_Store
+.vscode/
+.idea/
+# dist/ is COMMITTED — that's the install target
